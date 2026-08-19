@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Webpage Design</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+        <div class="navbar">
+            <div class="icon">
+                <h2 class="logo">Gl1tchgod</h2>
+            </div>
+
+            <!-- MENU -->
+            <div class="menu">
+                <ul>
+                    <li><a href="home.html"><i class="bxf bx-arrow-big-left"></i></a></li>
+                    <li><a href="home.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="service.html">SERVICE</a></li>
+                    <li><a href="design.html">DESIGN</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+
+            <div class="search">
+                <input class="srch" type="search" name="" placeholder="Type To text">
+                <a href="#"><button class="btn">Search</button></a>
+            </div>
+
+
+        </div>
+        <div class="content">
+            <h1>Web Design & <br><span>Development</span><br>Course</h1>
+            <P class="par">Learn web design and development from scratch with our comprehensive<br>course.</P>
+
+            <a class="cn" href="enrollbtn.html">ENROLL NOW</a>
+
+            <form class="form" onsubmit="event.preventDefault(); const emailInput = this.querySelector('input[name=\'email\']'); const passwordInput = this.querySelector('input[name=\'password\']'); const email = emailInput.value.trim(); const password = passwordInput.value.trim(); const pattern = /^[A-Za-z0-9._%+\-]{2,}@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/; const errorBox = this.querySelector('.error-message'); emailInput.setCustomValidity(''); passwordInput.setCustomValidity(''); errorBox.textContent = ''; errorBox.style.display = 'none'; if (!email || !password) { if (!email) { emailInput.setCustomValidity('Please enter your email.'); } if (!password) { passwordInput.setCustomValidity('Please enter your password.'); } errorBox.textContent = 'Please fill in both fields.'; errorBox.style.display = 'block'; this.reportValidity(); return; } if (!pattern.test(email)) { emailInput.setCustomValidity('Please enter a valid email address.'); errorBox.textContent = 'Please enter a valid email address.'; errorBox.style.display = 'block'; this.reportValidity(); return; } window.location.href='home.html';">
+                <h2>Login Here</h2>
+                <input type="email" name="email" placeholder="Enter Email Here" required oninput="this.setCustomValidity(''); this.form.querySelector('.error-message').style.display='none'; this.form.querySelector('.error-message').textContent='';">
+                <input type="password" name="password" placeholder="Enter Password Here" required oninput="this.setCustomValidity(''); this.form.querySelector('.error-message').style.display='none'; this.form.querySelector('.error-message').textContent='';">
+                <button class="btnn" type="submit">Login</button>
+                <p class="error-message" aria-live="polite"></p>
+
+                <p class="link">Don't have an account?<br>
+                <a href="signup.html">Sign up</a> here</a></p>
+                <p class="liw">Login with</p>
+
+                <div class="icons">
+                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                    <a href="https://www.instagram.com/gl1tchgodyt/"><ion-icon name="logo-instagram"></ion-icon></a>
+                    <a href="https://www.youtube.com/@Gl1tchgodyt"><ion-icon name="logo-youtube"></ion-icon></a>
+                    <a href="https://project.felixdeveloper1.workers.dev"><ion-icon name="logo-google"></ion-icon></a>  
+                    <a href="#"><ion-icon name="logo-discord"></ion-icon></a>
+            </div>
+           
+        </div>
+    </div>
+    <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+</body>
+</html>

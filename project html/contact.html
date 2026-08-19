@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="back-btn-wrap">
+        <button type="button" class="back-btn" aria-label="Go back" onclick="window.history.back();">&#8592;</button>
+    </div>
+
+    <style>
+        body{
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: url(contact\ image.jpg) no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .back-btn-wrap{
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            z-index: 10;
+        }
+
+        .back-btn{
+            width: 45px;
+            height: 45px;
+            border: 2px solid rgba(255, 255, 255, 0.7);
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.12);
+            color: #fff;
+            font-size: 28px;
+            line-height: 1;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            backdrop-filter: blur(10px);
+        }
+
+        .back-btn:hover{
+            background: rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</body>
+</html>
